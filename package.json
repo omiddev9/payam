@@ -1,0 +1,21 @@
+{
+  "name": "payam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "پایام — نرم‌افزار جامع مدیریت ساختمان",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "app": "node launcher.js",
+    "build:mac": "node scripts/build-mac.mjs",
+    "seed": "node server/seed.js --force"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
