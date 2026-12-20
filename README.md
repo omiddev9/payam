@@ -44,6 +44,8 @@
 
 ## نصب و اجرا
 
+برای نصب قدم‌به‌قدم و ساده، [راهنمای نصب آسان](INSTALL.md) را ببینید — در کمتر از پنج دقیقه برنامه بالا می‌آید.
+
 ```bash
 git clone https://github.com/omiddev9/payam.git
 cd payam
